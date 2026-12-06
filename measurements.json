@@ -1,0 +1,125 @@
+{
+  "application": {
+    "name": "DT-bäckenmätning",
+    "author": "Per Thunswärd",
+    "authorUrl": "https://www.uu.se/kontakt-och-organisation/personal?query=N9-9",
+    "lastUpdated": "2026-12-06"
+  },
+
+  "reportTemplate": {
+    "header": "DT bäckenmätning: Se nedan",
+    "comparisonText": "Inga tidigare relevanta undersökningar för jämförelse.",
+    "protocolText": "Utan kontrastmedel, lågdosprotokoll."
+  },
+
+  "pregnancyOptions": [
+    {
+      "value": "1",
+      "label": "Ej gravid",
+      "reportText": ""
+    },
+    {
+      "value": "2",
+      "label": "Gravid med huvud som föregående fosterdel",
+      "reportText": "Gravid med huvud som föregående fosterdel."
+    },
+    {
+      "value": "3",
+      "label": "Gravid med säte som föregående fosterdel",
+      "reportText": "Gravid med säte som föregående fosterdel."
+    }
+  ],
+
+  "measurements": [
+    {
+      "displayOrder": 10,
+      "section": "Steg 1: Transversell rekonstruktion",
+      "id": "interspinae",
+      "fieldId": "txtInterspinae",
+      "label": "Interspinaeavstånd",
+      "required": true,
+      "unit": "cm",
+      "thumbnail": "images/interspinae_thumb.jpg",
+      "fullImage": "images/interspinae_high.jpg",
+      "instruction": "Tunna snitt-serien axialt i Power Viewern (\"MPR\"), snittjocklek 7-10 mm, skelettfönster. Bekräfta att planet är vinkelrätt mot cristae iliacae (topogrammet kan användas som referens). Scrolla fram till spinae ischiadicae, mät där avståndet är kortast."
+    },
+
+    {
+      "displayOrder": 20,
+      "section": "Steg 2: Sagittal rekonstruktion",
+      "id": "sagittalIn",
+      "fieldId": "txtSagittalIn",
+      "label": "Sagittal ingångsdiameter",
+      "required": true,
+      "unit": "cm",
+      "thumbnail": "images/saggittalin_thumb.jpg",
+      "fullImage": "images/saggittalin_high.jpg",
+      "instruction": "Tunna snitt-serien sagittalt i Power Viewern (\"MPR\"), snittjocklek 7-10 mm, skelettfönster. Scrolla fram till symfysens mitt. Mät det kortaste avståndet mellan symfysens kraniala-dorsala omfång och sacrums kraniala-ventrala omfång."
+    },
+
+    {
+      "displayOrder": 30,
+      "section": "Steg 2: Sagittal rekonstruktion",
+      "id": "sagittalOut",
+      "fieldId": "txtSagittalOut",
+      "label": "Sagittal utgångsdiameter",
+      "required": true,
+      "unit": "cm",
+      "thumbnail": "images/saggittalout_thumb.jpg",
+      "fullImage": "images/saggittalout_high.jpg",
+      "instruction": "Tunna snitt-serien axialt i Power Viewern (\"MPR\"), snittjocklek 7-10 mm, skelettfönster. Scrolla fram till symfysens mitt. Mät det kortaste avståndet mellan symfysens kaudala-dorsala omfång och coccyx första böjbara led."
+    },
+
+    {
+      "displayOrder": 40,
+      "section": "Steg 2: Sagittal rekonstruktion",
+      "id": "symphysisCoccyx",
+      "fieldId": "txtSymphysisCoccyx",
+      "label": "Symfys-coccyxspetsavstånd",
+      "required": false,
+      "unit": "cm",
+      "thumbnail": "images/symphysiscoccyx_thumb.jpg",
+      "fullImage": "images/symphysiscoccyx_high.jpg",
+      "instruction": "Tunna snitt-serien axialt i Power Viewern (\"MPR\"), snittjocklek 7-10 mm, skelettfönster. Scrolla fram till symfysens mitt. Mät det kortaste avståndet mellan symfysens kaudala-dorsala omfång och coccyxspetsen."
+    },
+
+    {
+      "displayOrder": 50,
+      "section": "Steg 3: VRT",
+      "id": "diameterTransversa",
+      "fieldId": "txtDiameterTransversa",
+      "label": "Diameter transversa",
+      "required": false,
+      "unit": "cm",
+      "thumbnail": "images/diametertransversa_thumb.jpg",
+      "fullImage": "images/diametertransversa_high.jpg",
+      "instruction": "Tunna snitt-serien i 3D-modulen. Vinkla så att bäckenet blir rakt och att symfysen överlappar coccyx och spara en nyckelbild. Både diameter transversa och intertuberavståndet mäts i den sparade nyckelbilden (INTE i 3D-modulen)."
+    },
+
+    {
+      "displayOrder": 60,
+      "section": "Steg 3: VRT",
+      "id": "intertuber",
+      "fieldId": "txtIntertuber",
+      "label": "Intertuberavstånd",
+      "required": true,
+      "unit": "cm",
+      "thumbnail": "images/intertuber_thumb.jpg",
+      "fullImage": "images/intertuber_high.jpg",
+      "instruction": "Tunna snitt-serien i 3D-modulen. Vinkla så att bäckenet blir rakt och att symfysen överlappar coccyx och spara en nyckelbild. Både diameter transversa och intertuberavståndet mäts i den sparade nyckelbilden (INTE i 3D-modulen)."
+    }
+  ],
+
+  "calculations": {
+    "outputSum": {
+      "label": "Summa utgångsmått",
+      "fields": [
+        "txtSagittalOut",
+        "txtIntertuber",
+        "txtInterspinae"
+      ],
+      "unit": "cm",
+      "decimals": 1
+    }
+  }
+}
