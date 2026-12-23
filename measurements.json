@@ -93,7 +93,7 @@
       "unit": "cm",
       "thumbnail": "images/diametertransversa_thumb.jpg",
       "fullImage": "images/diametertransversa_high.jpg",
-      "instruction": "Tunna snitt-serien i 3D-modulen. Vinkla så att bäckenet blir rakt och att symfysen överlappar coccyx och spara en nyckelbild. Både diameter transversa och intertuberavståndet mäts i den sparade nyckelbilden (INTE i 3D-modulen)."
+      "instruction": "Tunna snitt-serien i 3D-modulen. Vinkla så att bäckenet blir rakt och att symfysen överlappar coccyx och spara en nyckelbild. Både diameter transversa och intertuberavståndet mäts i den sparade <u>nyckelbilden</u> (INTE i 3D-modulen)."
     },
 
     {
@@ -106,7 +106,7 @@
       "unit": "cm",
       "thumbnail": "images/intertuber_thumb.jpg",
       "fullImage": "images/intertuber_high.jpg",
-      "instruction": "Tunna snitt-serien i 3D-modulen. Vinkla så att bäckenet blir rakt och att symfysen överlappar coccyx och spara en nyckelbild. Både diameter transversa och intertuberavståndet mäts i den sparade nyckelbilden (INTE i 3D-modulen)."
+      "instruction": "Tunna snitt-serien i 3D-modulen. Vinkla så att bäckenet blir rakt och att symfysen överlappar coccyx och spara en nyckelbild. Både diameter transversa och intertuberavståndet mäts i den sparade <u>nyckelbilden</u> (INTE i 3D-modulen)."
     }
   ],
 
