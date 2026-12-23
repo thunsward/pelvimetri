@@ -99,7 +99,7 @@ function buildApplication() {
 
                     <div class="footer">
 
-                        * avser obligatoriskt fält.
+                        * avser obligatoriskt fält. Instruktionerna anpassade för användning med Philips (f.d. Carestream) Vue PACS.
 
                         <br><br>
 
